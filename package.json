@@ -1,0 +1,29 @@
+{
+  "name": "b-alg-100-bdx-1-1-organized-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "dev": "tsx src/organized.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EpitechBachelorPromo2029/B-ALG-100-BDX-1-1-organized-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EpitechBachelorPromo2029/B-ALG-100-BDX-1-1-organized-1/issues"
+  },
+  "homepage": "https://github.com/EpitechBachelorPromo2029/B-ALG-100-BDX-1-1-organized-1#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@vitest/coverage-v8": "^5.1.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "5.1.2"
+  }
+}
